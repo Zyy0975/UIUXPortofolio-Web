@@ -1,10 +1,8 @@
-# Portofolio Digital — Siswa Rekayasa Perangkat Lunak
+# Portofolio Digital Siswa RPL
 
-## Identitas Siswa
+## Informasi Proyek
 * **Nama:** M. Ghozy
-* **Kelas:** XI RPL (SMKN 6 Surakarta)
+* **Kelas:** XI RPL — SMKN 6 Surakarta
 * **Judul Website:** Portofolio Digital Siswa RPL
-
-## Tautan Proyek
-* **Website (GitHub Pages):** https://zyy0975.github.io/UIUX-Portofolio-Web/
-* **Desain UI/UX (Figma):** [Link File Figma Kamu](https://www.figma.com/design/XXXXXXXXXXXX/Portofolio-Web---M.-Ghozy)
+* **Link GitHub Pages:** https://zyy0975.github.io/UIUX-Portofolio-Web/
+* **Link File Figma:** https://www.figma.com/design/69UHmnqy8Qrdez0KuHZoIA/UIUX?m=auto&t=3ekNWMiVufJ5ceFg-1
