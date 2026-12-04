@@ -10,7 +10,6 @@
   --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Diperbaiki dari '-' menjadi '*' */
 *,
 *::before,
 *::after {
@@ -388,7 +387,6 @@ main {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-/* Ditambahkan: gaya tombol & ikon media sosial pada kontak.html */
 .social-links {
   margin-top: 2rem;
   max-width: 600px;
@@ -426,6 +424,82 @@ main {
   border-color: var(--accent-color);
   background-color: #EFF6FF;
   transform: translateY(-2px);
+}
+
+/* Custom Pop-up Modal Sesuai Theme */
+.popup-overlay[hidden] {
+  display: none;
+}
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  z-index: 200;
+  animation: fadeInOverlay 0.2s ease-out;
+}
+
+.popup-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--white);
+  color: var(--dark-color);
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 1.75rem;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+  animation: popupScaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.popup-badge {
+  display: inline-block;
+  background-color: #EFF6FF;
+  color: var(--accent-color);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.popup-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+  color: var(--dark-color);
+}
+
+.popup-card p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+@keyframes fadeInOverlay {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popupScaleIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .error-page {
